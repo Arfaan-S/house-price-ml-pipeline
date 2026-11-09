@@ -1,0 +1,56 @@
+{
+  "dataset_rows": 20640,
+  "random_state": 42,
+  "cv_folds": 5,
+  "cross_validation": {
+    "baseline_median": {
+      "rmse_mean": 118936.81048748665,
+      "rmse_std": 857.1930588254136,
+      "mae_mean": 88401.81076981024,
+      "r2_mean": -0.05697918769506853,
+      "seconds": 0.1
+    },
+    "ridge": {
+      "rmse_mean": 68433.25279594479,
+      "rmse_std": 807.7238012943883,
+      "mae_mean": 49164.71698946971,
+      "r2_mean": 0.6500455719394452,
+      "seconds": 0.1
+    },
+    "random_forest": {
+      "rmse_mean": 50452.21961929019,
+      "rmse_std": 815.6305286498641,
+      "mae_mean": 32888.40661241868,
+      "r2_mean": 0.8097880370465956,
+      "seconds": 7.0
+    },
+    "hist_gradient_boosting": {
+      "rmse_mean": 46894.55820283526,
+      "rmse_std": 909.9515117646653,
+      "mae_mean": 31184.184938242346,
+      "r2_mean": 0.8356364245741649,
+      "seconds": 1.6
+    }
+  },
+  "test": {
+    "best_model": "hist_gradient_boosting",
+    "best": {
+      "rmse": 45031.53735013423,
+      "mae": 30583.98685310406,
+      "r2": 0.8444091157578419,
+      "rmse_excluding_capped": 42296.40687150711,
+      "n_rows": 4128
+    },
+    "baseline_median": {
+      "rmse": 117256.68315792769,
+      "mae": 88227.46608527131,
+      "r2": -0.05493526800486759,
+      "rmse_excluding_capped": 98570.90787453558,
+      "n_rows": 4128
+    }
+  },
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4"
+  }
+}
