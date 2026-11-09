@@ -35,6 +35,17 @@ docker run -p 8000:8000 house-price-api
 Every valid prediction is appended to `logs/predictions.jsonl` (inputs, prediction,
 latency, timestamp). Set `PREDICTION_LOG_PATH` to change the location.
 
+```bash
+python -m src.monitor --log logs/predictions.jsonl     # service stats + drift check
+# Demo with simulated traffic (normal, covariate_shift, price_shock):
+python -m src.simulate normal
+python -m src.monitor --log logs/sim_normal.jsonl --labels logs/sim_normal_labels.csv \
+    --out reports/monitoring_normal.json
+python scripts/plot_monitoring.py                       # figures for the report
+```
+Drift is measured with the Population Stability Index (PSI < 0.1 ok, 0.1-0.25 warning,
+>= 0.25 alert). Performance alerts when the live RMSE exceeds 1.25 x the test RMSE.
+
 ## Data
 California Housing (1990 census), as used in Géron (2019); same data as the Kaggle
 dataset `camnugent/california-housing-prices`.

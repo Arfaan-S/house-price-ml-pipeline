@@ -1,0 +1,78 @@
+{
+  "service": {
+    "n_requests": 800,
+    "first_request": "2026-11-09T07:38:50.770291+00:00",
+    "last_request": "2026-11-09T20:57:50.770291+00:00",
+    "latency_ms_mean": 2.51,
+    "latency_ms_p95": 3.38,
+    "prediction_mean": 302094.77,
+    "prediction_median": 282387.02
+  },
+  "drift": [
+    {
+      "feature": "longitude",
+      "psi": 0.2805,
+      "ks_statistic": 0.0903,
+      "status": "ALERT"
+    },
+    {
+      "feature": "latitude",
+      "psi": 0.5063,
+      "ks_statistic": 0.1483,
+      "status": "ALERT"
+    },
+    {
+      "feature": "housing_median_age",
+      "psi": 0.0123,
+      "ks_statistic": 0.0497,
+      "status": "ok"
+    },
+    {
+      "feature": "total_rooms",
+      "psi": 0.0709,
+      "ks_statistic": 0.104,
+      "status": "ok"
+    },
+    {
+      "feature": "total_bedrooms",
+      "psi": 0.0113,
+      "ks_statistic": 0.0249,
+      "status": "ok"
+    },
+    {
+      "feature": "population",
+      "psi": 0.0114,
+      "ks_statistic": 0.0326,
+      "status": "ok"
+    },
+    {
+      "feature": "households",
+      "psi": 0.0099,
+      "ks_statistic": 0.0335,
+      "status": "ok"
+    },
+    {
+      "feature": "median_income",
+      "psi": 4.4351,
+      "ks_statistic": 0.5999,
+      "status": "ALERT"
+    },
+    {
+      "feature": "ocean_proximity",
+      "psi": 2.6972,
+      "ks_statistic": NaN,
+      "status": "ALERT"
+    }
+  ],
+  "drift_status": "ALERT",
+  "performance": {
+    "n_labelled": 800,
+    "rmse": 50741.9,
+    "mae": 37681.5,
+    "r2": 0.768,
+    "mean_error_bias": 3494.9,
+    "reference_rmse": 45031.5,
+    "rmse_ratio": 1.13,
+    "status": "ok"
+  }
+}

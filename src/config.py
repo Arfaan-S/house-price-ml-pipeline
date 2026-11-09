@@ -29,3 +29,9 @@ RANDOM_STATE = 42
 TEST_SIZE = 0.2
 CV_FOLDS = 5
 TARGET_CAP = 500001  # house values are censored at this value (EDA section 3)
+
+# --- Monitoring (see src/monitor.py) ---
+LOG_PATH = ROOT / "logs" / "predictions.jsonl"
+PSI_WARN = 0.1  # common rule of thumb: 0.1-0.25 = moderate shift
+PSI_ALERT = 0.25  # >= 0.25 = significant shift
+RMSE_ALERT_FACTOR = 1.25  # alert if live RMSE > 1.25 x test RMSE (own design choice)
