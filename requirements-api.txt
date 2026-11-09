@@ -1,0 +1,7 @@
+# Runtime dependencies for the prediction API (used by the Docker image).
+pandas==3.1.1
+numpy==2.5.4
+scikit-learn==1.9.1
+joblib>=1.4
+fastapi==0.162.2
+uvicorn==0.54.0

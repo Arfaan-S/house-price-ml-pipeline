@@ -6,3 +6,4 @@ models/*.joblib
 .pytest_cache/
 .env
 *.pyc
+logs/
