@@ -73,7 +73,7 @@ Repository: https://github.com/Arfaan-S/house-price-ml-pipeline (private)
 - `.github/workflows/ci.yml`: job `test` (pytest) and job `docker` (build, run, smoke test).
 - First attempt of `docker build` failed with "failed to connect to the docker API": Docker Desktop was not running. Started Docker Desktop, waited for "Engine running", build succeeded.
 - Local result: container built and ran; smoke test passed (prediction 450,039.59, invalid request 422), identical to the local run outside Docker.
-- Pushed to GitHub. GitHub Actions result: **[to confirm: both jobs green – add screenshot]**.
+- Pushed to GitHub. GitHub Actions result: both jobs green, CI #4.
 
 ### 10. Monitoring (`src/monitor.py`, `src/simulate.py`, `scripts/plot_monitoring.py`)
 - Three monitoring areas: service (volume, latency, prediction distribution), data drift (PSI with decile bins from the training inputs, plus KS statistic; categorical features via PSI on category shares), model performance (RMSE, MAE, R², bias once true values are available).
